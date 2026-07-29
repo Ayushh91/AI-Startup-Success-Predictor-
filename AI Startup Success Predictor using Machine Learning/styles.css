@@ -1,0 +1,119 @@
+/* Single light theme: edit these tokens to update the visual system. */
+:root {
+  --page: #f6f8fc;
+  --surface: #ffffff;
+  --text: #102a43;
+  --text-muted: #627d98;
+  --heading: #183b56;
+  --border: #dbe7f3;
+  --primary: #175a7a;
+  --focus-ring: #c7e4f3;
+  --sidebar-text: #102a43;
+  --shadow: 0 3px 12px rgb(19 55 88 / 6%);
+  --hero-shadow: 0 8px 22px rgb(16 42 67 / 16%);
+  --radius-md: 10px;
+  --radius-lg: 16px;
+}
+
+.stApp,
+[data-testid="stAppViewContainer"],
+[data-testid="stMain"] {
+  background: var(--page);
+  color: var(--text);
+}
+
+.block-container {
+  max-width: 1240px;
+  padding-top: 2.4rem;
+  padding-bottom: 3rem;
+}
+
+h1 {
+  color: var(--heading);
+  font-size: 2.75rem;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
+h2,
+h3 {
+  color: var(--heading);
+  font-weight: 700;
+}
+
+p,
+label,
+[data-testid="stMarkdownContainer"] {
+  color: var(--text);
+}
+
+[data-testid="stWidgetLabel"] { color: var(--text); font-size: 1rem; }
+
+[data-testid="stMetric"],
+[data-testid="stForm"] {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+
+[data-testid="stMetric"] {
+  padding: 1rem 1.2rem;
+  box-shadow: var(--shadow);
+}
+
+[data-testid="stMetricLabel"] { color: var(--text-muted); font-size: .9rem; }
+[data-testid="stMetricValue"] { color: var(--text); font-size: 1.45rem; }
+
+[data-testid="stForm"] { padding: 1.4rem 1.5rem .9rem; }
+
+div[data-baseweb="input"],
+[data-baseweb="select"] > div,
+[data-baseweb="slider"],
+[data-baseweb="popover"],
+[role="option"] {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+div[data-baseweb="input"],
+[data-baseweb="select"] > div { border-radius: var(--radius-md); }
+
+div[data-baseweb="input"]:focus-within,
+[data-baseweb="select"]:focus-within > div {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px var(--focus-ring);
+}
+
+[data-baseweb="input"] input,
+[data-baseweb="select"] input { color: var(--text); }
+
+[data-baseweb="select"] svg,
+[data-baseweb="select"] span { color: var(--text); fill: var(--text); }
+
+.stButton > button,
+.stFormSubmitButton > button {
+  border-radius: var(--radius-md);
+  font-size: 1rem;
+  font-weight: 700;
+  padding: .55rem 1.1rem;
+}
+
+[data-testid="stSidebar"] { background: var(--surface); }
+[data-testid="stSidebar"] * { color: var(--sidebar-text); }
+[data-testid="stSidebar"] .stAlert * { color: var(--text); }
+[data-testid="stSidebar"] .stButton button { background: var(--primary); color: var(--page); }
+
+.hero {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  box-shadow: var(--hero-shadow);
+  color: var(--text);
+  margin-bottom: 1.7rem;
+  padding: 1.7rem 2rem;
+}
+
+.hero h1 { color: var(--heading); margin: 0; }
+.hero p { color: var(--text-muted); font-size: 1.08rem; margin: .35rem 0 0; }
+.section-note { color: var(--text-muted); margin: -.35rem 0 .9rem; }
